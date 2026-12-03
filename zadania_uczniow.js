@@ -14,5 +14,5 @@ const profilUcznia = {
     poprawnaOdpowiedz: "4",
     podpowiedz: "Stosunek wysokości obiektu do długości jego cienia jest taki sam dla latarni i dla słupka – zapisz to jako proporcję (równość dwóch ułamków).",
 
-    wdrozenieCloudflare: "W przygotowaniu (Lokalnie)"
+    wdrozenieCloudflare: "AKTYWNE - Wdrożono automatycznie przez Git Push!"
 };
