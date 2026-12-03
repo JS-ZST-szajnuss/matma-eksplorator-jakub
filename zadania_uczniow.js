@@ -8,12 +8,12 @@
 //    "AKTYWNE - Wdrożono automatycznie przez Git Push!"
 
 const profilUcznia = {
-    imieNazwisko: "WPISZ SWOJE IMIĘ I NAZWISKO",
+    imieNazwisko: "Jakub Sza",
     klasa: "4 Technikum Programistyczne",
-    tytulZadania: "Zagadka Trójkąta Prostokątnego (Twierdzenie Pitagorasa)",
-    trescZadania: "Trójkąt prostokątny ma przyprostokątne o długości a = 6 cm oraz b = 8 cm. Oblicz długość przeciwprostokątnej c (wpisz samą liczbę).",
-    wzorMatematyczny: "a² + b² = c²   ⇒   6² + 8² = 36 + 64 = 100",
-    poprawnaOdpowiedz: "10",
-    podpowiedz: "Wyciągnij pierwiastek kwadratowy ze 100!",
+    tytulZadania: "Zagadka Twierdzenia Talesa",
+    trescZadania: "Latarnia rzuca cień o długości 6 metrów. W tym samym czasie stojący obok słupek o wysokości 2 metrów rzuca cień o długości 3 metrów. Jaką wysokość (w metrach) ma latarnia?",
+    wzorMatematyczny: "(H/6) = (2/3)",
+    poprawnaOdpowiedz: "4",
+    podpowiedz: "Stosunek wysokości obiektu do długości jego cienia jest taki sam dla latarni i dla słupka – zapisz to jako proporcję (równość dwóch ułamków).",
     wdrozenieCloudflare: "W przygotowaniu (Lokalnie)"
 };
